@@ -390,12 +390,12 @@ const handleContactSubmit = async (event) => {
   if (!contactForm || !contactSubmit) return;
 
   const formData = new FormData(contactForm);
-  const payload = {
+  const payload = new URLSearchParams({
     name: formData.get("name")?.toString().trim() || "",
     email: formData.get("email")?.toString().trim() || "",
     message: formData.get("message")?.toString().trim() || "",
     submittedAt: new Date().toISOString(),
-  };
+  });
   const buttonText = contactSubmit.textContent;
 
   contactSubmit.disabled = true;
@@ -407,10 +407,7 @@ const handleContactSubmit = async (event) => {
     await fetch(contactForm.action, {
       method: "POST",
       mode: "no-cors",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(payload),
+      body: payload,
     });
 
     contactForm.reset();
