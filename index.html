@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陳晏綾 Dephne 的個人履歷與作品集網站，聚焦 AI Automation、AI Workflow、流程優化與資料分析。">
+  <title>陳晏綾 Dephne | AI Workflow Portfolio</title>
+  <link rel="stylesheet" href="style.css?v=20260526-mobile-row-colors">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="主要導覽">
+      <a class="brand" href="#home" aria-label="回到首頁">
+        <span class="brand-mark">D</span>
+        <span>Dephne Chen</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="開啟導覽選單">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <h1>
+            <span class="name-zh">陳晏綾</span>
+            <span class="name-en">Dephne</span>
+          </h1>
+          <p class="typewriter-line" aria-label="核心專長">
+            <span id="typewriter-text"></span>
+            <span class="typewriter-cursor" aria-hidden="true"></span>
+          </p>
+          <p class="hero-intro">
+            具商管與營運背景，擅長從業務痛點與使用情境出發，透過 n8n、LLM API 等工具打造自動化流程與系統。專注於 Workflow Design，致力於透過數位流程優化，提升營運效率並打造流暢的使用體驗。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看專案</a>
+            <a class="btn btn-secondary" href="#contact">聯絡我</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="個人照片區">
+          <img class="profile-composite" src="assets/images/profile-hero.png?v=20260526-clean-composite" alt="陳晏綾 Dephne 個人作品集 Hero 形象照片">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Projects</p>
+        <h2>專案成就</h2>
+      </div>
+
+      <div class="case-study-wall" aria-label="專案作品展示牆">
+        <button class="case-study-card reveal" type="button" data-project-id="sales-report" aria-label="查看每日自動化業績回報系統專案詳情">
+          <span class="case-study-cover">
+            <img src="assets/images/projects/project-01-sales-report.png" alt="每日自動化業績回報系統 PPT 封面">
+          </span>
+          <span class="case-study-caption">每日自動化業績回報系統｜n8n × GCP VM</span>
+        </button>
+
+        <button class="case-study-card reveal" type="button" data-project-id="human-value" aria-label="查看 AI 時代下的人類價值探索專案詳情">
+          <span class="case-study-cover">
+            <img src="assets/images/projects/project-02-human-value.png" alt="AI 時代下的人類價值探索 PPT 封面">
+          </span>
+          <span class="case-study-caption">AI 時代下的人類價值探索｜互動式心理測驗網站</span>
+        </button>
+
+        <button class="case-study-card reveal" type="button" data-project-id="pilates-booking" aria-label="查看皮拉提斯預約系統專案詳情">
+          <span class="case-study-cover">
+            <img src="assets/images/projects/project-03-pilates-booking.png" alt="皮拉提斯預約系統 PPT 封面">
+          </span>
+          <span class="case-study-caption">皮拉提斯預約系統｜TidyCal × GitHub Pages</span>
+        </button>
+
+        <button class="case-study-card reveal" type="button" data-project-id="cafe-chatbot" aria-label="查看智能咖啡廳搜尋 Chatbot 專案詳情">
+          <span class="case-study-cover">
+            <img src="assets/images/projects/project-04-cafe-chatbot.png" alt="智能咖啡廳搜尋 Chatbot PPT 封面">
+          </span>
+          <span class="case-study-caption">用 n8n × Gemini 打造智能咖啡廳搜尋 Chatbot</span>
+        </button>
+
+        <button class="case-study-card reveal" type="button" data-project-id="churn-model" aria-label="查看電信客戶流失預測專案詳情">
+          <span class="case-study-cover">
+            <img src="assets/images/projects/project-05-churn-model.png" alt="電信客戶流失預測 PPT 封面">
+          </span>
+          <span class="case-study-caption">電信客戶流失預測</span>
+        </button>
+
+        <button class="case-study-card reveal" type="button" data-project-id="ai-kol" aria-label="查看 AI KOL 趨勢洞察專案詳情">
+          <span class="case-study-cover">
+            <img src="assets/images/projects/project-06-ai-kol.png" alt="AI KOL 趨勢洞察 PPT 封面">
+          </span>
+          <span class="case-study-caption">AI KOL 趨勢洞察：從數據發掘五大設計類型</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-backdrop" data-modal-close></div>
+      <div class="project-modal-panel" role="document">
+        <button class="modal-close" type="button" data-modal-close aria-label="關閉專案詳情">×</button>
+        <div class="modal-layout">
+          <div class="modal-cover project-cover" id="modal-cover">
+            <img id="modal-cover-image" src="assets/images/projects/project-01-sales-report.png" alt="">
+          </div>
+          <div class="modal-content">
+            <p class="modal-time" id="modal-time"></p>
+            <h3 id="modal-title"></h3>
+            <p class="modal-description" id="modal-description"></p>
+            <div class="modal-block">
+              <h4>成果亮點</h4>
+              <ul class="modal-highlights" id="modal-highlights"></ul>
+            </div>
+            <div class="modal-tags" id="modal-tags"></div>
+            <a class="modal-link" id="modal-link" href="https://www.canva.com/design/DAHKjcrt3Jk/gaDWqwxiXQakD8PBbzQ8_A/view?utm_content=DAHKjcrt3Jk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h4021631c0a" target="_blank" rel="noopener noreferrer">
+              查看專案 PPT <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="experience">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Experience</p>
+        <h2>個人經歷</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2026/3 - 仍在職</div>
+          <div class="timeline-card">
+            <h3>營運與行政管理 | 夏沐足湯健康館</h3>
+            <p class="timeline-role">儲備幹部</p>
+            <ul>
+              <li>協助店務營運、顧客預約與客服管理，優化日常行政與服務流程</li>
+              <li>建置業績與薪資管理模組，將每月對帳與計薪流程時間縮短約 50%</li>
+              <li>負責 10 人團隊排班與勞動工時管理</li>
+              <li>規劃每月行銷活動與社群圖文，提升顧客互動與品牌曝光</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2025/11 - 仍在職</div>
+          <div class="timeline-card">
+            <h3>AI 新秀計劃 | 國立台灣科技大學</h3>
+            <p class="timeline-role">學員</p>
+            <ul>
+              <li>實作 n8n workflow、RAG 與 AI automation 流程</li>
+              <li>探索 AI 工具整合、LLM 應用與 workflow 設計</li>
+              <li>延伸實作 GCP、靜態網站部署與自動化 side projects</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2025/4 - 2025/7</div>
+          <div class="timeline-card">
+            <h3>AI 數據應用人才養成班 | 緯育股份有限公司</h3>
+            <p class="timeline-role">學員</p>
+            <ul>
+              <li>使用 Python、Pandas、NumPy 進行資料清理、特徵工程與資料分析</li>
+              <li>建立顧客流失預測模型，完成模型訓練、效能評估與 SHAP 分析</li>
+              <li>應用 NLP 技術分析 32,000 筆虛擬角色文本資料</li>
+              <li>利用 Tableau 建立互動式儀表板</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2023/11 - 2024/12</div>
+          <div class="timeline-card">
+            <h3>品牌經營負責人 | fluorrr_28</h3>
+            <p class="timeline-role">品牌營運</p>
+            <ul>
+              <li>獨立經營 Instagram × Shopee 電商品牌</li>
+              <li>建立進銷存管理表格與產品編碼流程</li>
+              <li>規劃社群內容與廣告素材</li>
+              <li>協調供應商、採購與出貨流程</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2023/7 - 2023/10</div>
+          <div class="timeline-card">
+            <h3>Meta 數位媒體行銷顧問 AM | 翠克數位行銷有限公司</h3>
+            <p class="timeline-role">廣告行銷顧問</p>
+            <ul>
+              <li>規劃廣告投放與受眾策略，執行 A/B Testing</li>
+              <li>提升活動詢問度 30%、降低廣告成本 35%</li>
+              <li>定期產出 KPI 報告，分析曝光、點擊與轉換率</li>
+              <li>與業務與行銷團隊跨部門協作</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-date">2023/1 - 2023/7</div>
+          <div class="timeline-card">
+            <h3>行銷廣告實習生 | WeddingDay 宇宙方塊股份有限公司</h3>
+            <p class="timeline-role">行銷廣告實習</p>
+            <ul>
+              <li>協助廣告優化師進行數據清洗與資料彙整</li>
+              <li>支援 KPI 報表製作與成效追蹤</li>
+              <li>協助社群廣告內容與素材製作</li>
+              <li>累積數據整理、成效分析與內容優化經驗</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item timeline-item-education reveal">
+          <div class="timeline-date">2019 - 2023</div>
+          <div class="timeline-education">
+            <h3>國立臺北大學</h3>
+            <p>企業管理學系 ｜ Bachelor of Business Administration</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Skills</p>
+        <h2>技能</h2>
+      </div>
+
+      <div class="skills-flow-list">
+        <article class="skill-flow reveal">
+          <div class="skill-flow-copy">
+            <h3>AI 自動化 / 工作流</h3>
+            <p>流程設計、工具串接與 AI 工作流整合</p>
+          </div>
+          <div class="skill-flow-controls" aria-label="AI 自動化與工作流技能">
+            <button class="skill-flow-arrow" type="button" data-skill-direction="-1" aria-label="AI 自動化與工作流技能向左滑動">‹</button>
+            <div class="skill-flow-window" tabindex="0" aria-label="AI 自動化與工作流技能清單">
+              <div class="skill-flow-line">
+                <span>n8n</span><span>Prompt Engineering</span><span>API Integration</span><span>LLM Application</span><span>RAG</span><span>Workflow Design</span><span>Process Automation</span>
+              </div>
+            </div>
+            <button class="skill-flow-arrow" type="button" data-skill-direction="1" aria-label="AI 自動化與工作流技能向右滑動">›</button>
+          </div>
+        </article>
+
+        <article class="skill-flow reveal">
+          <div class="skill-flow-copy">
+            <h3>資料分析 / 視覺化</h3>
+            <p>從資料整理到洞察呈現</p>
+          </div>
+          <div class="skill-flow-controls" aria-label="資料分析與視覺化技能">
+            <button class="skill-flow-arrow" type="button" data-skill-direction="-1" aria-label="資料分析與視覺化技能向左滑動">‹</button>
+            <div class="skill-flow-window" tabindex="0" aria-label="資料分析與視覺化技能清單">
+              <div class="skill-flow-line">
+                <span>Python</span><span>Pandas</span><span>NumPy</span><span>Tableau</span><span>Google Sheets</span><span>Excel</span><span>SHAP</span><span>scikit-learn</span><span>NLP</span><span>TF-IDF</span><span>K-means</span>
+              </div>
+            </div>
+            <button class="skill-flow-arrow" type="button" data-skill-direction="1" aria-label="資料分析與視覺化技能向右滑動">›</button>
+          </div>
+        </article>
+
+        <article class="skill-flow reveal">
+          <div class="skill-flow-copy">
+            <h3>雲端技術 / 部署</h3>
+            <p>靜態部署、自動化與雲端環境實作</p>
+          </div>
+          <div class="skill-flow-controls" aria-label="雲端技術與部署技能">
+            <button class="skill-flow-arrow" type="button" data-skill-direction="-1" aria-label="雲端技術與部署技能向左滑動">‹</button>
+            <div class="skill-flow-window" tabindex="0" aria-label="雲端技術與部署技能清單">
+              <div class="skill-flow-line">
+                <span>Google Cloud Platform</span><span>VM Deployment</span><span>Docker</span><span>Static Website Deployment</span><span>Git / GitHub</span><span>GitHub Pages</span><span>GCP Cloud Storage</span><span>Streamlit</span>
+              </div>
+            </div>
+            <button class="skill-flow-arrow" type="button" data-skill-direction="1" aria-label="雲端技術與部署技能向右滑動">›</button>
+          </div>
+        </article>
+
+        <article class="skill-flow reveal">
+          <div class="skill-flow-copy">
+            <h3>行銷與營運</h3>
+            <p>行銷執行、營運流程與團隊協作</p>
+          </div>
+          <div class="skill-flow-controls" aria-label="行銷與營運技能">
+            <button class="skill-flow-arrow" type="button" data-skill-direction="-1" aria-label="行銷與營運技能向左滑動">‹</button>
+            <div class="skill-flow-window" tabindex="0" aria-label="行銷與營運技能清單">
+              <div class="skill-flow-line">
+                <span>營運管理</span><span>流程優化</span><span>排班管理</span><span>KPI 分析</span><span>A/B Testing</span><span>社群內容規劃</span><span>跨部門溝通</span>
+              </div>
+            </div>
+            <button class="skill-flow-arrow" type="button" data-skill-direction="1" aria-label="行銷與營運技能向右滑動">›</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Certificates</p>
+        <h2>證照</h2>
+      </div>
+
+      <div class="credential-showcase" aria-label="Credential Bento Grid">
+        <div class="credential-featured">
+          <article class="credential-card credential-card-ms reveal">
+            <div class="credential-mark" aria-hidden="true">MS</div>
+            <div>
+              <p class="credential-label">AI Foundation</p>
+              <h3>Microsoft AI-900</h3>
+              <p>AI 人工智慧基礎認證，建立雲端 AI 服務與應用概念。</p>
+            </div>
+          </article>
+
+          <article class="credential-card credential-card-aws reveal">
+            <div class="credential-mark" aria-hidden="true">AWS</div>
+            <div>
+              <p class="credential-label">Cloud AI</p>
+              <h3>AWS AI Practitioner</h3>
+              <p>聚焦 AI 應用、雲端服務與 responsible AI 的基礎能力。</p>
+            </div>
+          </article>
+
+          <article class="credential-card credential-card-n8n-one reveal">
+            <div class="credential-mark" aria-hidden="true">n8n</div>
+            <div>
+              <p class="credential-label">Workflow</p>
+              <h3>n8n Level 1 &amp; Level 2</h3>
+              <p>自動化流程設計、節點串接與 workflow 邏輯整合能力。</p>
+            </div>
+          </article>
+
+          <article class="credential-card credential-card-gcp reveal">
+            <div class="credential-mark" aria-hidden="true">GCP</div>
+            <div>
+              <p class="credential-label">Cloud Basics</p>
+              <h3>
+                <span class="credential-title-desktop">Google Cloud Fundamentals</span>
+                <span class="credential-title-mobile">Google Cloud</span>
+              </h3>
+              <p>Cloud Computing Fundamentals 與 GCP 核心服務理解。</p>
+            </div>
+          </article>
+
+          <article class="credential-card credential-card-gemini reveal">
+            <div class="credential-mark" aria-hidden="true">G</div>
+            <div>
+              <p class="credential-label">AI Integration</p>
+              <h3>Gemini Integration / Infrastructure</h3>
+              <p>Gemini 1.0 Pro 應用整合與 Google Cloud infrastructure 學習。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="credential-secondary reveal">
+          <p>Additional Learning</p>
+          <div class="learning-tags" aria-label="Additional learning credentials">
+            <span>TOEIC 795</span>
+            <span>GEPT 中級</span>
+            <span>Python Programming</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-layout reveal">
+        <div class="contact-copy">
+          <p class="section-kicker">Contact</p>
+          <h2>
+            <span>Let's talk</span>
+            <span>for something</span>
+            <span>special</span>
+          </h2>
+          <p class="contact-intro">若你正在尋找能理解營運流程、資料分析與 AI 自動化落地的跨域夥伴，歡迎與我聯繫。</p>
+        </div>
+
+        <form class="contact-form" action="https://script.google.com/macros/s/AKfycbxZkI9BlmPJSOryxM_0kyrgoFNnV_68MlggdqA9hViaW-4WWstjQ10Lel3fwjTBajDtBQ/exec" method="post" aria-label="Contact form">
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="8" required></textarea>
+          </div>
+
+          <button class="contact-submit" type="submit">Send Message</button>
+          <p class="contact-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <span>© <span id="current-year">2026</span> Dephne Chen.</span>
+      <span>Exploring AI, automation &amp; digital experiences.</span>
+    </p>
+  </footer>
+
+  <script src="script.js?v=20260526-modal-link-fix"></script>
+</body>
+</html>
